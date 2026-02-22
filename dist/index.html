@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cooper’s Robot Lab 3D</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#1d4ed8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Robot Lab" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <script type="module" crossorigin src="/assets/index-BjfDuGyu.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D8CK5G4K.css">
+  </head>
+  <body>
+    <canvas id="app-canvas"></canvas>
+
+    <div class="ui-card" aria-label="Game Controls">
+      <h1>Cooper’s Robot Lab 3D</h1>
+      <p class="score">Score: <span id="score-value">0</span></p>
+      <div class="actions">
+        <button id="test-robot-btn" type="button">Test Robot</button>
+        <button id="reset-btn" type="button">Reset</button>
+      </div>
+
+      <p id="status-line" class="status-line" aria-live="polite">Tap a part to start building.</p>
+
+      <div id="rotate-controls" class="rotate-controls hidden" aria-label="Selected Part Controls">
+        <button id="rotate-left-btn" type="button">Rotate Left</button>
+        <button id="rotate-right-btn" type="button">Rotate Right</button>
+        <button id="spin-btn" type="button">Spin</button>
+        <button id="done-btn" type="button">Done</button>
+      </div>
+
+      <div class="parts-section" aria-label="Robot Parts Inventory">
+        <h2>Parts</h2>
+        <div class="parts-grid">
+          <button type="button" class="part-btn" data-part="head">😀 Head</button>
+          <button type="button" class="part-btn" data-part="body">📦 Body</button>
+          <button type="button" class="part-btn" data-part="arms">🦾 Arms</button>
+          <button type="button" class="part-btn" data-part="legs">🦿 Legs</button>
+          <button type="button" class="part-btn" data-part="brain">🧠 Brain</button>
+          <button type="button" class="part-btn" data-part="heart">❤️ Heart Core</button>
+        </div>
+      </div>
+
+      <details class="a2hs-help">
+        <summary>📲 Put this on iPad Home Screen</summary>
+        <ol>
+          <li>Open this app in Safari.</li>
+          <li>Tap the Share button.</li>
+          <li>Tap Add to Home Screen.</li>
+        </ol>
+      </details>
+    </div>
+
+  </body>
+</html>
